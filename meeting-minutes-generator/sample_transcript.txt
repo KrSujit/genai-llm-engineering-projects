@@ -1,0 +1,62 @@
+[Auto-generated transcript — Whisper large-v3 — 2026-08-27 09:03 UTC — meeting_2026-08-27_sap-s4-cutover.m4a]
+[NOTE: This is a fictional sample transcript used to demonstrate the pipeline. All names, companies, and details are invented for portfolio purposes only.]
+
+00:00:03 Priya Nair: Morning everyone, thanks for joining. This is the weekly status check-in for the S4HANA migration workstream at Solvara Manufacturing. On the call we have myself as project lead, Tom Baynes from Basis, Rachel Ofori from Functional/FI-CO, and Daniel Kessler from the client side representing Solvara IT. Let's start with a quick round of updates. Tom, can you kick us off with the Basis status?
+
+00:00:31 Tom Baynes: Sure. The sandbox refresh finished Tuesday night and QAS is now on the same support pack level as production, SP14. We did hit an issue with the HANA DB sizing on the new QAS instance, it's running about 15 percent over the allocated memory footprint during the batch window. I'll raise a ticket with the infra team today and I will have a resizing proposal ready by Thursday.
+
+00:01:10 Priya Nair: Okay, thanks Tom. That sizing issue is a blocker for the performance testing cycle, correct?
+
+00:01:16 Tom Baynes: Correct, we can't start performance testing until that's resolved. I'd estimate we lose two to three days if infra doesn't prioritize it.
+
+00:01:28 Priya Nair: Understood, that's a risk we need to flag. Daniel, can you escalate the infra ticket internally once Tom raises it?
+
+00:01:35 Daniel Kessler: Yes, I will escalate it with our infrastructure lead as soon as Tom's ticket is in. I'll do that today.
+
+00:01:44 Priya Nair: Great, thank you. Rachel, how's FI-CO looking?
+
+00:01:50 Rachel Ofori: FI-CO configuration is mostly on track. We finished the new asset accounting chart of accounts mapping last week and validated it against the legacy GL. There's one open decision though — the client hasn't confirmed whether they want parallel valuation ledgers for the two local GAAP requirements in Germany and Poland. Without that decision we can't finalize the ledger setup in the config.
+
+00:02:20 Daniel Kessler: Good point. We discussed this internally and the business has decided to go with parallel ledgers for both entities. I'll send the formal sign-off email by end of day tomorrow, but you can proceed on that basis now.
+
+00:02:38 Rachel Ofori: Perfect, that unblocks us. I'll update the ledger configuration this week and have it ready for review by next Monday.
+
+00:02:47 Priya Nair: Great, that's a decision worth capturing — parallel valuation ledgers approved for Germany and Poland. Rachel, are there any other open items on FI-CO?
+
+00:02:58 Rachel Ofori: One more thing — we're still waiting on the finalized chart of authorization roles from the security team for the FI module. Without those we can't complete the user acceptance testing scripts for the finance track.
+
+00:03:14 Priya Nair: Who owns getting those roles finalized?
+
+00:03:17 Rachel Ofori: That's actually on Tom's side I believe, since Basis owns the security build.
+
+00:03:22 Tom Baynes: Yes, that's on me. I'll get the authorization roles finalized and sent to Rachel by next Wednesday.
+
+00:03:30 Priya Nair: Okay, noted as an action item for Tom, due next Wednesday. Let's talk about the cutover plan. Daniel, has the business confirmed the go-live weekend?
+
+00:03:44 Daniel Kessler: Yes, the steering committee confirmed the go-live weekend of October 17th through 19th. That's locked in now.
+
+00:03:53 Priya Nair: Excellent, I'll update the project plan to reflect October 17th as the confirmed cutover date. That also means we need the cutover runbook drafted well before that. Tom, can you own drafting the technical cutover runbook?
+
+00:04:10 Tom Baynes: Yes, I'll draft the technical cutover runbook and share it with the team for review by September 15th.
+
+00:04:18 Priya Nair: Perfect. And I will own coordinating the business cutover checklist with the process leads, I'll have a first draft by September 20th. One more risk I want to flag — we're relying on a third-party EDI middleware vendor for the order-to-cash interfaces, and they haven't confirmed their test environment availability yet. If that slips, it could delay our integration testing cycle.
+
+00:04:52 Daniel Kessler: I'll chase the EDI vendor directly, I have a contact there. I'll follow up today and report back by Friday.
+
+00:05:02 Priya Nair: Thanks Daniel. Let's also quickly touch on training. Rachel, where are we on the end-user training materials for finance?
+
+00:05:12 Rachel Ofori: Draft training slides for the FI-CO process are about 70 percent done. I will complete the first full draft by September 5th and share it with Daniel for business review.
+
+00:05:25 Daniel Kessler: Sounds good, I'll coordinate reviewers on our side once I receive the draft.
+
+00:05:31 Priya Nair: Great. To summarize the key decisions and actions before we close — decision one, parallel valuation ledgers approved for Germany and Poland. Action items: Tom to propose HANA sizing fix by Thursday, Daniel to escalate the infra ticket today, Tom to finalize authorization roles for Rachel by next Wednesday, Tom to draft the cutover runbook by September 15th, I will draft the business cutover checklist by September 20th, Daniel to chase the EDI vendor and report back by Friday, and Rachel to complete the FI-CO training draft by September 5th. Risks to track: HANA sizing may delay performance testing by two to three days, and the EDI middleware vendor's test environment availability is unconfirmed. Does anyone have anything else before we wrap up?
+
+00:06:28 Tom Baynes: Nothing from me, all clear.
+
+00:06:30 Rachel Ofori: Nothing further, thanks everyone.
+
+00:06:33 Daniel Kessler: All good on my end, talk soon.
+
+00:06:36 Priya Nair: Great, thanks all, same time next week. Meeting adjourned.
+
+[End of transcript — duration 00:06:41]

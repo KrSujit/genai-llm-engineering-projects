@@ -1,0 +1,9 @@
+# Python dependencies for the Python -> C++ Code Optimizer.
+#
+# NOTE: this project's other core dependency is a system-level C++
+# compiler (g++, tested with GCC 13), NOT a pip package. See README.md
+# "Setup" for how to install it. It is required to compile and run the
+# translated C++ side of the benchmark; without it the notebook can
+# still generate/translate code but cannot compile or execute it.
+
+openai==1.59.6

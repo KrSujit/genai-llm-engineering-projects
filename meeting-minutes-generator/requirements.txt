@@ -1,0 +1,15 @@
+# Core dependencies required to run the notebook / structuring pipeline
+openai==1.51.2
+jupyter==1.0.0
+nbconvert==7.16.4
+ipykernel==6.29.5
+
+# --- Optional: local (open-source) transcription backends -----------------
+# Not required to run notebook.ipynb (which uses the pre-written
+# sample_transcript.txt), but needed if you point transcribe.py at a real
+# audio file using backend="openai_whisper" or backend="faster_whisper".
+# Uncomment the one you want. Both require ffmpeg to be installed on PATH
+# (e.g. `apt-get install ffmpeg` / `brew install ffmpeg`).
+#
+# openai-whisper==20231117
+# faster-whisper==1.0.3
